@@ -6,12 +6,11 @@ body {
 	}
 	#GFG {
 		background-image:
-		url(TORAL.JPG),
+		url(TORAL.jpg),
 		url(TADVI.JPG);
 		background-position: center,center;
 		background-repeat: no-repeat, no-repeat;
 	background-size: 400px 300px, 500px 400px;
 		padding:25px;
 		height:400px;
-		color: white;
 	}
